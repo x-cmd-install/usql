@@ -14,15 +14,15 @@ x install usql
 
 ## Code insight
 
-Total: **30,326** lines of code across **255** files in the top 5 languages.
+Total: **36,156** lines of code across **281** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 28,623 | 5,227 | 1,945 | 223 |
+| Go | 34,414 | 6,697 | 2,291 | 249 |
 | Sql | 1,097 | 326 | 230 | 23 |
-| Sh | 428 | 76 | 72 | 5 |
+| Sh | 459 | 89 | 76 | 5 |
 | Python | 110 | 4 | 0 | 3 |
-| Yaml | 51 | 13 | 7 | 1 |
+| Yaml | 59 | 19 | 7 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,183 · **Forks**: 406 · **Open issues**: 0 · **Contributors**: 35
+- **Stars**: 10,184 · **Forks**: 406 · **Open issues**: 0 · **Contributors**: 35
 
 ## Totals (cumulative)
 
-- **Releases**: 96 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1366
+- **Releases**: 96 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1386
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 50 |
-| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 106 |
-| 90d | 2026-08-31 | 2 | 0 | 0 | 0 | 0 | 180 |
-| last180d | 2026-06-02 | 2 | 0 | 0 | 0 | 0 | 180 |
-| 360d | 2025-12-04 | 16 | 0 | 0 | 0 | 0 | 202 |
-| last720d | 2024-12-09 | 28 | 0 | 0 | 0 | 0 | 218 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 70 |
+| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 126 |
+| 90d | 2026-09-01 | 2 | 0 | 0 | 0 | 0 | 200 |
+| last180d | 2026-06-03 | 2 | 0 | 0 | 0 | 0 | 200 |
+| 360d | 2025-12-05 | 16 | 0 | 0 | 0 | 0 | 222 |
+| last720d | 2024-12-10 | 27 | 0 | 0 | 0 | 0 | 238 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for usql lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:49:27Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:14:11Z._
