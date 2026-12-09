@@ -14,14 +14,14 @@ x install usql
 
 ## Code insight
 
-Total: **38,388** lines of code across **299** files in the top 5 languages.
+Total: **38,497** lines of code across **302** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 35,300 | 6,893 | 2,358 | 254 |
-| Yaml | 1,409 | 482 | 77 | 13 |
+| Go | 35,154 | 6,859 | 2,346 | 254 |
+| Yaml | 1,555 | 509 | 77 | 15 |
 | Sql | 1,093 | 338 | 230 | 24 |
-| Sh | 459 | 89 | 76 | 5 |
+| Sh | 568 | 126 | 90 | 6 |
 | Python | 110 | 4 | 0 | 3 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.21.6` (2026-09-22)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-08
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 10,194 · **Forks**: 406 · **Open issues**: 0 · **Contributors**: 35
+- **Stars**: 10,196 · **Forks**: 406 · **Open issues**: 0 · **Contributors**: 35
 
 ## Totals (cumulative)
 
-- **Releases**: 96 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1403
+- **Releases**: 96 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1408
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 59 |
-| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 109 |
-| 90d | 2026-09-09 | 2 | 0 | 0 | 0 | 0 | 213 |
-| last180d | 2026-06-11 | 2 | 0 | 0 | 0 | 0 | 217 |
-| 360d | 2025-12-13 | 16 | 0 | 0 | 0 | 0 | 239 |
-| last720d | 2024-12-18 | 27 | 0 | 0 | 0 | 0 | 255 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 64 |
+| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 114 |
+| 90d | 2026-09-10 | 2 | 0 | 0 | 0 | 0 | 218 |
+| last180d | 2026-06-12 | 2 | 0 | 0 | 0 | 0 | 222 |
+| 360d | 2025-12-14 | 16 | 0 | 0 | 0 | 0 | 244 |
+| last720d | 2024-12-19 | 27 | 0 | 0 | 0 | 0 | 260 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for usql lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:53:46Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:39:47Z._
