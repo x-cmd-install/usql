@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.21.6` (2026-09-22)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 10,196 · **Forks**: 406 · **Open issues**: 0 · **Contributors**: 35
+- **Stars**: 10,198 · **Forks**: 406 · **Open issues**: 0 · **Contributors**: 35
 
 ## Totals (cumulative)
 
-- **Releases**: 96 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1408
+- **Releases**: 96 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1409
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 64 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 114 |
-| 90d | 2026-09-10 | 2 | 0 | 0 | 0 | 0 | 218 |
-| last180d | 2026-06-12 | 2 | 0 | 0 | 0 | 0 | 222 |
-| 360d | 2025-12-14 | 16 | 0 | 0 | 0 | 0 | 244 |
-| last720d | 2024-12-19 | 27 | 0 | 0 | 0 | 0 | 260 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 65 |
+| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 115 |
+| 90d | 2026-09-11 | 2 | 0 | 0 | 0 | 0 | 219 |
+| last180d | 2026-06-13 | 2 | 0 | 0 | 0 | 0 | 223 |
+| 360d | 2025-12-15 | 16 | 0 | 0 | 0 | 0 | 245 |
+| last720d | 2024-12-20 | 27 | 0 | 0 | 0 | 0 | 261 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for usql lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:39:47Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:29:58Z._
