@@ -14,11 +14,11 @@ x install usql
 
 ## Code insight
 
-Total: **39,277** lines of code across **311** files in the top 5 languages.
+Total: **40,935** lines of code across **317** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 35,884 | 6,995 | 2,367 | 263 |
+| Go | 37,542 | 7,333 | 2,519 | 269 |
 | Yaml | 1,555 | 509 | 77 | 15 |
 | Sql | 1,093 | 338 | 230 | 24 |
 | Sh | 618 | 140 | 92 | 6 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.21.6` (2026-09-22)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 - **Assets in release**: 9
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 96 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1412
+- **Releases**: 96 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1423
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 68 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 118 |
-| 90d | 2026-09-12 | 2 | 0 | 0 | 0 | 0 | 222 |
-| last180d | 2026-06-14 | 2 | 0 | 0 | 0 | 0 | 226 |
-| 360d | 2025-12-16 | 16 | 0 | 0 | 0 | 0 | 248 |
-| last720d | 2024-12-21 | 27 | 0 | 0 | 0 | 0 | 264 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 79 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 129 |
+| 90d | 2026-09-13 | 2 | 0 | 0 | 0 | 0 | 233 |
+| last180d | 2026-06-15 | 2 | 0 | 0 | 0 | 0 | 237 |
+| 360d | 2025-12-17 | 16 | 0 | 0 | 0 | 0 | 259 |
+| last720d | 2024-12-22 | 27 | 0 | 0 | 0 | 0 | 275 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for usql lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:57:33Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:20:27Z._
