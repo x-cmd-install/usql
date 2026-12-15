@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,203 · **Forks**: 407 · **Open issues**: 0 · **Contributors**: 35
+- **Stars**: 10,204 · **Forks**: 407 · **Open issues**: 0 · **Contributors**: 35
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 79 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 128 |
-| 90d | 2026-09-15 | 1 | 0 | 0 | 0 | 0 | 233 |
-| last180d | 2026-06-17 | 2 | 0 | 0 | 0 | 0 | 238 |
-| 360d | 2025-12-19 | 16 | 0 | 0 | 0 | 0 | 259 |
-| last720d | 2024-12-24 | 27 | 0 | 0 | 0 | 0 | 275 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 79 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 128 |
+| 90d | 2026-09-16 | 1 | 0 | 0 | 0 | 0 | 233 |
+| last180d | 2026-06-18 | 2 | 0 | 0 | 0 | 0 | 238 |
+| 360d | 2025-12-20 | 16 | 0 | 0 | 0 | 0 | 259 |
+| last720d | 2024-12-25 | 27 | 0 | 0 | 0 | 0 | 275 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for usql lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:09:36Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:16:42Z._
