@@ -14,12 +14,12 @@ x install usql
 
 ## Code insight
 
-Total: **42,697** lines of code across **322** files in the top 5 languages.
+Total: **43,233** lines of code across **323** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 39,212 | 7,526 | 2,640 | 273 |
-| Yaml | 1,633 | 543 | 79 | 16 |
+| Go | 39,530 | 7,587 | 2,660 | 274 |
+| Yaml | 1,851 | 605 | 82 | 16 |
 | Sql | 1,107 | 342 | 234 | 24 |
 | Sh | 618 | 141 | 92 | 6 |
 | Python | 110 | 4 | 0 | 3 |
@@ -42,43 +42,43 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.22.1` (2026-12-26)
-- **Last commit**: 2026-12-26
+- **Latest**: `v0.22.2` (2026-12-27)
+- **Last commit**: 2026-12-27
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 10,214 · **Forks**: 406 · **Open issues**: 0 · **Contributors**: 35
+- **Stars**: 10,215 · **Forks**: 405 · **Open issues**: 0 · **Contributors**: 35
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1457
+- **Releases**: 98 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1468
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 0 | 0 | 0 | 0 | 111 |
-| last60d | 2026-10-27 | 1 | 0 | 0 | 0 | 0 | 161 |
-| 90d | 2026-09-27 | 1 | 0 | 0 | 0 | 0 | 219 |
-| last180d | 2026-06-29 | 3 | 0 | 0 | 0 | 0 | 271 |
-| 360d | 2025-12-31 | 16 | 0 | 0 | 0 | 0 | 292 |
-| last720d | 2025-01-05 | 27 | 0 | 0 | 0 | 0 | 307 |
+| 30d | 2026-11-28 | 2 | 0 | 0 | 0 | 0 | 77 |
+| last60d | 2026-10-29 | 2 | 0 | 0 | 0 | 0 | 168 |
+| 90d | 2026-09-29 | 2 | 0 | 0 | 0 | 0 | 208 |
+| last180d | 2026-07-01 | 4 | 0 | 0 | 0 | 0 | 282 |
+| 360d | 2026-01-02 | 17 | 0 | 0 | 0 | 0 | 299 |
+| last720d | 2025-01-07 | 28 | 0 | 0 | 0 | 0 | 318 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [usql-0.22.1-darwin-amd64.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.1/usql-0.22.1-darwin-amd64.tar.bz2) | 41.4 MiB | `native/darwin/x64` |
-| [usql-0.22.1-darwin-arm64.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.1/usql-0.22.1-darwin-arm64.tar.bz2) | 38.7 MiB | `native/darwin/arm64` |
-| [usql-0.22.1-darwin-universal.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.1/usql-0.22.1-darwin-universal.tar.bz2) | 80.0 MiB | `native/darwin/x64` |
-| [usql-0.22.1-linux-amd64.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.1/usql-0.22.1-linux-amd64.tar.bz2) | 45.2 MiB | `native/linux/x64` |
-| [usql-0.22.1-linux-arm.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.1/usql-0.22.1-linux-arm.tar.bz2) | 22.6 MiB | `native/linux/arm` |
-| [usql-0.22.1-linux-arm64.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.1/usql-0.22.1-linux-arm64.tar.bz2) | 41.7 MiB | `native/linux/arm64` |
-| [usql-0.22.1-windows-amd64.zip](https://github.com/xo/usql/releases/download/v0.22.1/usql-0.22.1-windows-amd64.zip) | 46.7 MiB | `native/win/x64` |
-| [usql-0.22.1.vex.json](https://github.com/xo/usql/releases/download/v0.22.1/usql-0.22.1.vex.json) | 306 B | `other` |
-| [usql_static-0.22.1-linux-amd64.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.1/usql_static-0.22.1-linux-amd64.tar.bz2) | 43.9 MiB | `native/linux/x64` |
-| [usql_static-0.22.1-linux-arm64.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.1/usql_static-0.22.1-linux-arm64.tar.bz2) | 40.4 MiB | `native/linux/arm64` |
+| [usql-0.22.2-darwin-amd64.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-darwin-amd64.tar.bz2) | 41.5 MiB | `native/darwin/x64` |
+| [usql-0.22.2-darwin-arm64.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-darwin-arm64.tar.bz2) | 38.9 MiB | `native/darwin/arm64` |
+| [usql-0.22.2-darwin-universal.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-darwin-universal.tar.bz2) | 80.4 MiB | `native/darwin/x64` |
+| [usql-0.22.2-linux-amd64.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-linux-amd64.tar.bz2) | 45.4 MiB | `native/linux/x64` |
+| [usql-0.22.2-linux-arm.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-linux-arm.tar.bz2) | 22.9 MiB | `native/linux/arm` |
+| [usql-0.22.2-linux-arm64.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-linux-arm64.tar.bz2) | 41.9 MiB | `native/linux/arm64` |
+| [usql-0.22.2-windows-amd64.zip](https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-windows-amd64.zip) | 47.0 MiB | `native/win/x64` |
+| [usql-0.22.2.vex.json](https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2.vex.json) | 306 B | `other` |
+| [usql_static-0.22.2-linux-amd64.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.2/usql_static-0.22.2-linux-amd64.tar.bz2) | 44.2 MiB | `native/linux/x64` |
+| [usql_static-0.22.2-linux-arm64.tar.bz2](https://github.com/xo/usql/releases/download/v0.22.2/usql_static-0.22.2-linux-arm64.tar.bz2) | 40.5 MiB | `native/linux/arm64` |
 
 ## Improve this data
 
@@ -89,4 +89,4 @@ Install metadata for usql lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:24:23Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:09:20Z._
