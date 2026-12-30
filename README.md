@@ -14,14 +14,14 @@ x install usql
 
 ## Code insight
 
-Total: **43,233** lines of code across **323** files in the top 5 languages.
+Total: **43,178** lines of code across **324** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 39,530 | 7,587 | 2,660 | 274 |
-| Yaml | 1,851 | 605 | 82 | 16 |
+| Yaml | 1,784 | 558 | 82 | 16 |
 | Sql | 1,107 | 342 | 234 | 24 |
-| Sh | 618 | 141 | 92 | 6 |
+| Sh | 630 | 154 | 96 | 7 |
 | Python | 110 | 4 | 0 | 3 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.22.2` (2026-12-27)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-29
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 10,219 · **Forks**: 405 · **Open issues**: 0 · **Contributors**: 35
+- **Stars**: 10,221 · **Forks**: 405 · **Open issues**: 0 · **Contributors**: 35
 
 ## Totals (cumulative)
 
-- **Releases**: 98 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1468
+- **Releases**: 98 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1470
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 0 | 0 | 0 | 0 | 77 |
-| last60d | 2026-10-30 | 2 | 0 | 0 | 0 | 0 | 168 |
-| 90d | 2026-09-30 | 2 | 0 | 0 | 0 | 0 | 208 |
-| last180d | 2026-07-02 | 4 | 0 | 0 | 0 | 0 | 282 |
-| 360d | 2026-01-03 | 17 | 0 | 0 | 0 | 0 | 299 |
-| last720d | 2025-01-08 | 28 | 0 | 0 | 0 | 0 | 318 |
+| 30d | 2026-11-30 | 2 | 0 | 0 | 0 | 0 | 79 |
+| last60d | 2026-10-31 | 2 | 0 | 0 | 0 | 0 | 170 |
+| 90d | 2026-10-01 | 2 | 0 | 0 | 0 | 0 | 210 |
+| last180d | 2026-07-03 | 4 | 0 | 0 | 0 | 0 | 284 |
+| 360d | 2026-01-04 | 17 | 0 | 0 | 0 | 0 | 301 |
+| last720d | 2025-01-09 | 28 | 0 | 0 | 0 | 0 | 320 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for usql lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:50:52Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:57:52Z._
