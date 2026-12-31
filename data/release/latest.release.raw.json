@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 43563069,
       "digest": "sha256:3cdd6e0b091c7449796198d6a51e97e29a735a7c6dbc85494a4647fce07b5bb1",
-      "download_count": 60,
+      "download_count": 79,
       "created_at": "2026-12-27T14:49:50Z",
       "updated_at": "2026-12-27T14:49:55Z",
       "browser_download_url": "https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-darwin-amd64.tar.bz2"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 40749528,
       "digest": "sha256:9868e0fae7352422462eed3a1fcc57208ba9afed9854ea12fb884e950001b2c5",
-      "download_count": 95,
+      "download_count": 123,
       "created_at": "2026-12-27T14:49:49Z",
       "updated_at": "2026-12-27T14:49:51Z",
       "browser_download_url": "https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-darwin-arm64.tar.bz2"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 84315416,
       "digest": "sha256:703a821821712029cff176471ff7063e94e1f63e848bcc63237e54b08593c13c",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-27T14:49:49Z",
       "updated_at": "2026-12-27T14:49:53Z",
       "browser_download_url": "https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-darwin-universal.tar.bz2"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 47567027,
       "digest": "sha256:85e6c299ef2f5e26265a4633efe837d3b815d45548b26818051b1eee028d2bbe",
-      "download_count": 252,
+      "download_count": 342,
       "created_at": "2026-12-27T14:49:49Z",
       "updated_at": "2026-12-27T14:49:52Z",
       "browser_download_url": "https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-linux-amd64.tar.bz2"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 23965516,
       "digest": "sha256:aeee866ed22d32959b3aef94d7351cb5869eda3260a4623e2e94b80f291721ff",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-27T14:49:49Z",
       "updated_at": "2026-12-27T14:49:58Z",
       "browser_download_url": "https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-linux-arm.tar.bz2"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 43923073,
       "digest": "sha256:b7c30f7c046237935077020ea09b6b596a49f0ee44e48fc6e41e56245eaff115",
-      "download_count": 71,
+      "download_count": 89,
       "created_at": "2026-12-27T14:49:49Z",
       "updated_at": "2026-12-27T14:49:51Z",
       "browser_download_url": "https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-linux-arm64.tar.bz2"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 49250371,
       "digest": "sha256:133f065d7cac3f94a86f27ed4ed4a3969cfcc4dea6ba5c292e5cf601fd749284",
-      "download_count": 250,
+      "download_count": 295,
       "created_at": "2026-12-27T14:49:52Z",
       "updated_at": "2026-12-27T14:49:57Z",
       "browser_download_url": "https://github.com/xo/usql/releases/download/v0.22.2/usql-0.22.2-windows-amd64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 46357747,
       "digest": "sha256:aeea09539044cd2320f366b61ec9d5947845204072b9e402bcb56231b32629c8",
-      "download_count": 113,
+      "download_count": 135,
       "created_at": "2026-12-27T14:49:49Z",
       "updated_at": "2026-12-27T14:50:03Z",
       "browser_download_url": "https://github.com/xo/usql/releases/download/v0.22.2/usql_static-0.22.2-linux-amd64.tar.bz2"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 42457397,
       "digest": "sha256:ec0204e098671defa50f3fa6a8e65f946d0f82675c0646d6367be46dcffae4a7",
-      "download_count": 22,
+      "download_count": 26,
       "created_at": "2026-12-27T14:49:49Z",
       "updated_at": "2026-12-27T14:50:02Z",
       "browser_download_url": "https://github.com/xo/usql/releases/download/v0.22.2/usql_static-0.22.2-linux-arm64.tar.bz2"
