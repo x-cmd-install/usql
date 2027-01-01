@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,224 · **Forks**: 405 · **Open issues**: 0 · **Contributors**: 35
+- **Stars**: 10,225 · **Forks**: 405 · **Open issues**: 0 · **Contributors**: 35
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 0 | 0 | 0 | 0 | 79 |
-| last60d | 2026-11-01 | 2 | 0 | 0 | 0 | 0 | 170 |
-| 90d | 2026-10-02 | 2 | 0 | 0 | 0 | 0 | 210 |
-| last180d | 2026-07-04 | 4 | 0 | 0 | 0 | 0 | 284 |
-| 360d | 2026-01-05 | 17 | 0 | 0 | 0 | 0 | 301 |
-| last720d | 2025-01-10 | 28 | 0 | 0 | 0 | 0 | 320 |
+| 30d | 2026-12-02 | 2 | 0 | 0 | 0 | 0 | 79 |
+| last60d | 2026-11-02 | 2 | 0 | 0 | 0 | 0 | 170 |
+| 90d | 2026-10-03 | 2 | 0 | 0 | 0 | 0 | 210 |
+| last180d | 2026-07-05 | 4 | 0 | 0 | 0 | 0 | 284 |
+| 360d | 2026-01-06 | 17 | 0 | 0 | 0 | 0 | 301 |
+| last720d | 2025-01-11 | 28 | 0 | 0 | 0 | 0 | 320 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for usql lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:02:40Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:25:00Z._
